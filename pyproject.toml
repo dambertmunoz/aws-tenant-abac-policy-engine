@@ -1,0 +1,11 @@
+[project]
+name = "aws-tenant-abac-policy-engine"
+version = "0.1.0"
+description = "ABAC tenant policy decision engine for AWS Python backends"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Dambert Munoz", email = "dmsantillana2705@gmail.com" }]
+license = "MIT"
+
+[tool.unittest]
+start-dir = "tests"
